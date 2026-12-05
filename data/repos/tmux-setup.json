@@ -5,11 +5,11 @@
   "visibility": "public",
   "default_branch": "main",
   "language": "Python",
-  "direction": "IDLE",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-31T06:11:52Z",
+  "last_activity": "2026-12-05T17:50:05Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 4,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 1,
@@ -31,7 +31,24 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-02T00:06:31Z",
+      "text": "commit 1537e24 \u2014 Merge pull request 'ci: library baseline with genuine tests and lint producers' (#11) from ci/policy-validation-clean into main"
+    },
+    {
+      "time": "2026-12-01T23:35:21Z",
+      "text": "commit a89675a \u2014 ci: library baseline with genuine tests and lint producers"
+    },
+    {
+      "time": "2026-12-01T23:04:58Z",
+      "text": "commit ad0555e \u2014 [chore] Sync repository standards v1 (fa5ca13d)"
+    },
+    {
+      "time": "2026-12-01T22:49:19Z",
+      "text": "commit 3c8295f \u2014 chore: sync repository standards v1"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

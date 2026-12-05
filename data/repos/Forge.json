@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/Forge",
   "visibility": "public",
   "default_branch": "main",
-  "language": "PHP",
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T04:55:24Z",
+  "last_activity": "2026-12-05T05:32:46Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 4,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 3,
@@ -31,7 +31,24 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-04T14:50:55Z",
+      "text": "commit b6be4f0 \u2014 Merge pull request '[chore] Sync repository standards v1 (e4128e5a)' (#22) from chore/repo-standards-v1-e4128e5a into main"
+    },
+    {
+      "time": "2026-12-03T05:34:13Z",
+      "text": "commit a90caaf \u2014 chore: sync repository standards v1"
+    },
+    {
+      "time": "2026-12-01T16:55:39Z",
+      "text": "commit 2248565 \u2014 Merge pull request '[chore] Sync repository standards v1 (dc639067)' (#20) from chore/repo-standards-v1-dc639067 into main"
+    },
+    {
+      "time": "2026-12-01T12:50:22Z",
+      "text": "commit 3db8aa7 \u2014 chore: sync repository standards v1"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

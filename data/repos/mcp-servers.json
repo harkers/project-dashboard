@@ -4,10 +4,10 @@
   "github_url": "https://github.com/harkers/mcp-servers",
   "visibility": "public",
   "default_branch": "main",
-  "language": null,
+  "language": "Python",
   "direction": "IDLE",
   "attention": "green",
-  "last_activity": "2026-10-07T09:23:26Z",
+  "last_activity": "2026-11-23T05:21:32Z",
   "stats": {
     "commits_7d": 0,
     "issues_closed_7d": 0,
