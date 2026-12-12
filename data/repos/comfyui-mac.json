@@ -4,10 +4,10 @@
   "github_url": "https://github.com/harkers/comfyui-mac",
   "visibility": "public",
   "default_branch": "main",
-  "language": "TypeScript",
+  "language": "Python",
   "direction": "IDLE",
   "attention": "green",
-  "last_activity": "2026-10-07T04:48:04Z",
+  "last_activity": "2026-12-04T14:50:51Z",
   "stats": {
     "commits_7d": 0,
     "issues_closed_7d": 0,

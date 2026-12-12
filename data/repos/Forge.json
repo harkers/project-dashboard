@@ -4,10 +4,10 @@
   "github_url": "https://github.com/harkers/Forge",
   "visibility": "public",
   "default_branch": "main",
-  "language": "PHP",
+  "language": "Python",
   "direction": "IDLE",
   "attention": "green",
-  "last_activity": "2026-10-07T04:55:24Z",
+  "last_activity": "2026-12-11T05:18:16Z",
   "stats": {
     "commits_7d": 0,
     "issues_closed_7d": 0,
