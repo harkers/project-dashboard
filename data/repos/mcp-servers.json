@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/mcp-servers",
   "visibility": "public",
   "default_branch": "main",
-  "language": null,
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T09:23:26Z",
+  "last_activity": "2026-12-18T17:12:18Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 7,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 0,
@@ -31,7 +31,36 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-18T17:12:15Z",
+      "text": "commit 44edbcb \u2014 [chore] Sync repository standards v1 (dc663a21)"
+    },
+    {
+      "time": "2026-12-18T17:12:13Z",
+      "text": "commit 172b221 \u2014 chore: sync repository standards v1"
+    },
+    {
+      "time": "2026-12-16T22:05:54Z",
+      "text": "commit 291a358 \u2014 Merge pull request 'docs: restore repo-specific agent guidance' (#8) from docs/restore-agent-guidance into main"
+    },
+    {
+      "time": "2026-12-16T22:01:19Z",
+      "text": "commit a54b809 \u2014 docs: keep the repo-specific agent guidance that AGENTS.md could not carry"
+    },
+    {
+      "time": "2026-12-16T21:55:07Z",
+      "text": "commit bc37801 \u2014 Merge pull request 'chore: save uncommitted work from mcp-servers (2026-12-16)' (#7) from wip/uncommitted-20261216-mcp-servers into main"
+    },
+    {
+      "time": "2026-12-16T21:52:07Z",
+      "text": "commit 6e18451 \u2014 Merge origin/main into the saved uncommitted work; conflicts take the upstream version"
+    },
+    {
+      "time": "2026-12-16T21:13:24Z",
+      "text": "commit d634ead \u2014 wip: uncommitted work saved from mcp-servers on 20261216"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": []

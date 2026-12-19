@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/zen-tei",
   "visibility": "public",
   "default_branch": "main",
-  "language": "Shell",
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T04:50:36Z",
+  "last_activity": "2026-12-18T17:46:50Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 4,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 1,
@@ -31,7 +31,24 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-18T17:46:47Z",
+      "text": "commit 25863cc \u2014 [chore] Sync repository standards v1 (dc663a21)"
+    },
+    {
+      "time": "2026-12-18T17:46:45Z",
+      "text": "commit d872e3d \u2014 chore: sync repository standards v1"
+    },
+    {
+      "time": "2026-12-16T21:51:32Z",
+      "text": "commit 4c8d928 \u2014 Merge pull request 'chore: save uncommitted work from zen-tei (2026-12-16)' (#5) from wip/uncommitted-20261216-zen-tei into main"
+    },
+    {
+      "time": "2026-12-16T21:14:39Z",
+      "text": "commit b39454e \u2014 wip: uncommitted work saved from zen-tei on 20261216"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

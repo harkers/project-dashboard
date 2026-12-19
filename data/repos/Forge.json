@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/Forge",
   "visibility": "public",
   "default_branch": "main",
-  "language": "PHP",
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T04:55:24Z",
+  "last_activity": "2026-12-18T15:49:32Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 2,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 3,
@@ -31,7 +31,16 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-18T15:49:28Z",
+      "text": "commit 2a9a8b2 \u2014 [chore] Sync repository standards v1 (dc663a21)"
+    },
+    {
+      "time": "2026-12-18T15:49:25Z",
+      "text": "commit ebab98c \u2014 chore: sync repository standards v1"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/comfyui-mac",
   "visibility": "public",
   "default_branch": "main",
-  "language": "TypeScript",
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T04:48:04Z",
+  "last_activity": "2026-12-18T16:27:15Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 4,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 1,
@@ -31,7 +31,24 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-18T16:27:13Z",
+      "text": "commit e21a972 \u2014 [chore] Sync repository standards v1 (dc663a21)"
+    },
+    {
+      "time": "2026-12-18T16:27:11Z",
+      "text": "commit e7255d9 \u2014 chore: sync repository standards v1"
+    },
+    {
+      "time": "2026-12-16T21:51:29Z",
+      "text": "commit 19fdaaf \u2014 Merge pull request 'chore: save uncommitted work from comfyui-mac (2026-12-16)' (#12) from wip/uncommitted-20261216-comfyui-mac into main"
+    },
+    {
+      "time": "2026-12-16T21:13:14Z",
+      "text": "commit 82dabfd \u2014 wip: uncommitted work saved from comfyui-mac on 20261216"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

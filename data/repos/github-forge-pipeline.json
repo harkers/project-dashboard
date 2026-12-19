@@ -4,12 +4,12 @@
   "github_url": "https://github.com/harkers/github-forge-pipeline",
   "visibility": "public",
   "default_branch": "main",
-  "language": "TypeScript",
-  "direction": "IDLE",
+  "language": "Python",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-07T04:44:34Z",
+  "last_activity": "2026-12-18T16:56:46Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 2,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 34,
@@ -31,7 +31,16 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-18T16:56:41Z",
+      "text": "commit a21e08d \u2014 [chore] Sync repository standards v1 (dc663a21)"
+    },
+    {
+      "time": "2026-12-18T16:56:39Z",
+      "text": "commit 5260839 \u2014 chore: sync repository standards v1"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [
