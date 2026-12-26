@@ -5,11 +5,11 @@
   "visibility": "public",
   "default_branch": "main",
   "language": "Python",
-  "direction": "IDLE",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-31T06:11:52Z",
+  "last_activity": "2026-12-26T13:35:56Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 5,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 1,
@@ -31,7 +31,28 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-22T11:47:59Z",
+      "text": "commit ddf03d3 \u2014 Merge pull request 'Cleanup: a folder deleted during the run is not an error' (#14) from fix/cleanup-vanished into main"
+    },
+    {
+      "time": "2026-12-22T11:20:31Z",
+      "text": "commit 7874733 \u2014 Cleanup: survive a folder vanishing during discovery; skip only missing folders"
+    },
+    {
+      "time": "2026-12-22T11:18:45Z",
+      "text": "commit 489eceb \u2014 Cleanup: a folder deleted during the run is not an error"
+    },
+    {
+      "time": "2026-12-22T09:30:39Z",
+      "text": "commit f3d69ab \u2014 Merge pull request 'Add weekly Mac worktree cleanup job' (#13) from feat/worktree-cleanup into main"
+    },
+    {
+      "time": "2026-12-22T08:47:27Z",
+      "text": "commit b7e2c07 \u2014 Add weekly Mac worktree cleanup job"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [
