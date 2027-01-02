@@ -5,11 +5,11 @@
   "visibility": "public",
   "default_branch": "main",
   "language": "Python",
-  "direction": "IDLE",
+  "direction": "ACTIVE DELIVERY",
   "attention": "green",
-  "last_activity": "2026-10-31T06:11:52Z",
+  "last_activity": "2027-01-02T17:05:57Z",
   "stats": {
-    "commits_7d": 0,
+    "commits_7d": 3,
     "issues_closed_7d": 0,
     "prs_merged_7d": 0,
     "open_issues": 1,
@@ -31,7 +31,20 @@
     "readme": null,
     "todo_schema": null
   },
-  "timeline": [],
+  "timeline": [
+    {
+      "time": "2026-12-27T22:24:10Z",
+      "text": "commit 793478b \u2014 Merge pull request 'Cleanup: every 6 hours, plus node_modules and Gradle builds' (#15) from gc-six-hourly into main"
+    },
+    {
+      "time": "2026-12-27T22:20:59Z",
+      "text": "commit f6944e2 \u2014 Cleanup: guard build folders by checkout, borrowed node_modules and nested repositories"
+    },
+    {
+      "time": "2026-12-27T22:12:55Z",
+      "text": "commit 6448791 \u2014 Cleanup: run every 6 hours; also remove idle node_modules and Gradle build folders"
+    }
+  ],
   "work": {
     "issues": [],
     "prs": [

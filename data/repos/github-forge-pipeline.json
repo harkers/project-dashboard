@@ -4,10 +4,10 @@
   "github_url": "https://github.com/harkers/github-forge-pipeline",
   "visibility": "public",
   "default_branch": "main",
-  "language": "TypeScript",
+  "language": "Python",
   "direction": "IDLE",
   "attention": "green",
-  "last_activity": "2026-10-07T04:44:34Z",
+  "last_activity": "2026-12-18T16:56:46Z",
   "stats": {
     "commits_7d": 0,
     "issues_closed_7d": 0,

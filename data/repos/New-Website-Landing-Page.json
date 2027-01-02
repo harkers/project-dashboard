@@ -4,10 +4,10 @@
   "github_url": "https://github.com/harkers/New-Website-Landing-Page",
   "visibility": "public",
   "default_branch": "master",
-  "language": null,
+  "language": "Python",
   "direction": "IDLE",
   "attention": "green",
-  "last_activity": "2017-07-16T08:50:15Z",
+  "last_activity": "2026-12-02T05:18:25Z",
   "stats": {
     "commits_7d": 0,
     "issues_closed_7d": 0,
